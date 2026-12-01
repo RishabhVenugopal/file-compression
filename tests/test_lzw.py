@@ -1,5 +1,5 @@
 from algorithms.lzw import encode, decode
-from algorithms.bit_utils import pack_codes, unpack_codes
+from util.bit_utils import pack_codes, unpack_codes
 import random
 
 

@@ -1,3 +1,5 @@
+# Huffman bit utils
+
 def pack_bits(bit_string):
     if len(bit_string) % 8 != 0:
         bit_string = bit_string + "0" * (8 - len(bit_string) % 8)
@@ -12,6 +14,7 @@ def unpack_bits(data, bits_length):
     bit_string = "".join(f"{byte:08b}" for byte in data)
     return bit_string[0: bits_length]
 
+# LZW bit utils
 
 def pack_codes(codes: list[int]):
     buffer = 0
